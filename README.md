@@ -16,3 +16,6 @@ Rupee to paise conversion, Indian number formatting, field validation, line and 
 
 ## Known limits
 No server, accounts or PDF export. The draft lives in one browser only.
+
+## Deploy
+Vite static site, deployed on Vercel (Hobby).
