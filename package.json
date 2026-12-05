@@ -1,0 +1,14 @@
+{
+  "name": "invoice-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Invoice builder: React front end with validated line items, tax maths, saved drafts and CSV export",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": { "react": "^18.3.1", "react-dom": "^18.3.1" },
+  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^5.4.11" }
+}
